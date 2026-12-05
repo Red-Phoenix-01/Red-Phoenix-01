@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="assets/cyberpunk-banner.png"
+    src="cyberpunk-banner.png"
     alt="Dev Vishnu Raj - Code. Break. Fix. Repeat."
     width="100%"
   />
