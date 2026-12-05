@@ -48,14 +48,29 @@
 ![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github)
 ---
 
+
 ## 📊 Coding Footprints
 
-![Blaze's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Red-Phoenix-01&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Red-Phoenix-01&theme=nightowl&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Red-Phoenix-01&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Red-Phoenix-01&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Dev Vishnu's GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Red-Phoenix-01&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+    height="180"
+  />
+</p>
 
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=Red-Phoenix-01&label=Profile%20Views&color=00d9ff&style=flat"
+    alt="Profile Views"
+  />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=brohi&label=Profile%20views&color=0e75b6&style=flat" alt="brohi" /> 
 
 
 
